@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+
+    <!-- KHÔNG SỬ DỤNG base -->
+    <!-- <base href=""> -->
+
+    <title>CÔNG TY TNHH DU LỊCH QUỐC TẾ DHTravel</title>
+
+    <meta name="description" content="CÔNG TY TNHH DU LỊCH QUỐC TẾ DHTravel chuyên tour trong nước, tour nước ngoài, visa, thuê xe du lịch, đặt phòng và thuê HDV.">
+
+    <meta name="keywords" content="du lịch, tour trong nước, tour nước ngoài, visa, thuê xe, đặt phòng">
+
+    <meta name="robots" content="index,follow">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <!-- KHÔNG URL — FAVICON LOCAL -->
+    <link rel="shortcut icon" href="upload\photo\logo.jpg" type="image/x-icon">
+
+    <!-- THÔNG TIN ĐỊA LÝ (KHÔNG DOMAIN) -->
+    <meta name="ICBM" content="10.806816,106.6429202">
+    <meta name="geo.position" content="10.806816,106.6429202">
+    <meta name="geo.placename" content="242/25 Nguyễn Thiện Thuật, Phường 3, Quận 3, TP.HCM">
+    <meta name="author" content="CÔNG TY TNHH DU LỊCH QUỐC TẾ DHTravel">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <!-- BỎ TẤT CẢ OG / TWITTER / CANONICAL (VÌ KHÔNG DOMAIN) -->
+    <!-- WEB FONT LOCAL (Nếu không có fonts thì bỏ luôn đoạn này) -->
+    <script>
+        WebFontConfig = {
+            custom: {
+                families: ['SFUFuturaBook', 'SVNAvobold', 'UTMFlamenco', 'FontAwesome'],
+                urls: ['css/fonts.css']
+            },
+            timeout: 300
+        }
+
+        ;
+        (function(d) {
+                var wf = d.createElement('script');
+                var s = d.scripts[0];
+                wf.src = 'js/webfont.js';
+                /* tải bản WebFont local nếu có */
+                wf.async = true;
+                s.parentNode.insertBefore(wf, s);
+            }
+
+        )(document);
+    </script>
+    <!-- CSS LOCAL -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/use.awesome.css">
+    <link rel="stylesheet" href="css/vegas.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/plugin.css">
+    <link rel="stylesheet" href="jssor/jssor.css">
+    <style>
+        /* Container chính của slider */
+        /* Slider container resize */
+        
+        .slider_container {
+            position: relative;
+            margin: 0 auto;
+            top: 0;
+            left: 0;
+            width: 100%;
+            /* auto theo màn hình */
+            max-width: 1600px;
+            height: 450px;
+            /* giảm chiều cao */
+            overflow: hidden;
+        }
+        /* Vùng chứa ảnh */
+        
+        .slider_container .slides {
+            width: 100%;
+            height: 450px;
+            overflow: hidden;
+        }
+        /* Ảnh resize chuẩn */
+        
+        .slider_container .slides img[u="image"] {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* luôn đẹp */
+        }
+        /* Dot navigator style */
+        
+        .jssorb057 .i {
+            position: absolute;
+            cursor: pointer;
+        }
+        
+        .jssorb057 .i .b {
+            fill: #fff;
+            fill-opacity: 0.5;
+        }
+        
+        .jssorb057 .i:hover .b {
+            fill-opacity: .7;
+        }
+        
+        .jssorb057 .iav .b {
+            fill-opacity: 1;
+        }
+        
+        .jssorb057 .i.idn {
+            opacity: .3;
+        }
+        /* Bảng tour */
+        
+        .table.tours {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+        
+        .table.tours th,
+        .table.tours td {
+            border: 1px solid #d1dbe5;
+            padding: 15px;
+            font-size: 14px;
+        }
+        
+        .table.tours th {
+            background: #163963;
+            color: #fff;
+            text-align: center;
+            font-weight: 600;
+        }
+        /* Ô điểm đến */
+        
+        .table.tours td.diem-den {
+            width: 32%;
+            vertical-align: top;
+            padding: 15px !important;
+        }
+        /* Khung chứa toàn bộ item */
+        
+        .tour-cell-first {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* Căn giữa ngang */
+            text-align: center;
+            /* Chữ căn giữa */
+        }
+        /* KHUNG ẢNH */
+        
+        .tour-thumb {
+            width: 100%;
+            /* full ô */
+            max-width: 350px;
+            /* giới hạn tối đa */
+            height: 230px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            /* Căn giữa ngang */
+            align-items: center;
+            /* Căn giữa dọc */
+            border: 1px solid #ddd;
+            background: #fff;
+        }
+        /* ẢNH */
+        
+        .tour-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* Không méo hình */
+            display: block;
+        }
+        
+        .tour-title {
+            text-align: center;
+            font-weight: 600;
+            text-transform: uppercase;
+            line-height: 1.4;
+        }
+        /* Nút liên hệ */
+        
+        .btn-tour {
+            background: #e74c3c;
+            color: #fff;
+            border: none;
+            padding: 7px 24px;
+            border-radius: 4px;
+            font-size: 13px;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+        
+        .btn-tour:hover {
+            background: #c0392b;
+        }
+        /* Các cột còn lại: căn giữa, giữa dòng */
+        
+        .table.tours td.text-center {
+            text-align: center;
+            vertical-align: middle;
+        }
+        /* Giá */
+        
+        .table.tours td.price {
+            color: #e60000;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+        /* ===== SECTION & HEADER ===== */
+        /* ===== SECTION ===== */
+        /* ================================
+   FULL WIDTH – FULL SCREEN
+   ================================ */
+        /* Section kéo full 100% */
+        
+        .tour-ngoai-block {
+            width: 100%;
+            max-width: 100%;
+            margin: 80px 0 80px;
+            padding: 0;
+            background: #f5f6f8;
+        }
+        /* Header xanh + đỏ giữ nguyên */
+        
+        .tour-ngoai-heading {
+            width: 100%;
+        }
+        
+        .tour-ngoai-subheading {
+            margin-left: 40px;
+            /* cho đẹp */
+        }
+        /* VIEWPORT FULL MÀN HÌNH */
+        
+        .tour-slider-viewport {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            padding: 0 40px 20px;
+            /* cách 2 bên 40px cho thoáng */
+        }
+        /* TRACK FULL WIDTH, CARD GIÃN HẾT */
+        
+        .tour-slider-track {
+            display: flex;
+            gap: 28px;
+            /* khoảng cách giữa các card */
+            width: 100%;
+        }
+        /* CARD FULL-WIDTH CHUẨN DESKTOP
+   = 4 card full màn hình, không bị co lại
+*/
+        
+        .tour-card {
+            flex: 1 0 calc((100% - 3 * 28px) / 4);
+            max-width: calc((100% - 3 * 28px) / 4);
+            background: #fff;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+        }
+        /* Ảnh to hơn để full layout */
+        
+        .tour-card-img-wrap {
+            height: 280px;
+        }
+        
+        .tour-card-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        /* NÚT NEXT/PREV FULL-WIDTH STYLE */
+        
+        .slider-arrow {
+            position: absolute;
+            top: 45%;
+            transform: translateY(-50%);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: white;
+            border: none;
+            font-size: 26px;
+            color: #0b3f78;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+            cursor: pointer;
+            z-index: 100;
+        }
+        
+        .slider-prev {
+            left: 10px;
+        }
+        
+        .slider-next {
+            right: 10px;
+        }
+        /* ================================
+   RESPONSIVE 
+   ================================ */
+        /* Tablet ngang – 3 card */
+        
+        @media (max-width: 1199px) {
+            .tour-card {
+                flex: 1 0 calc((100% - 2 * 28px) / 3);
+                max-width: calc((100% - 2 * 28px) / 3);
+            }
+        }
+        /* Tablet dọc – 2 card */
+        
+        @media (max-width: 991px) {
+            .tour-card {
+                flex: 1 0 calc((100% - 28px) / 2);
+                max-width: calc((100% - 28px) / 2);
+            }
+        }
+        /* Mobile – 1 card full */
+        
+        @media (max-width: 600px) {
+            .tour-card {
+                flex: 1 0 90%;
+                max-width: 90%;
+            }
+            .tour-card-img-wrap {
+                height: 220px;
+            }
+            .slider-prev {
+                left: 5px;
+            }
+            .slider-next {
+                right: 5px;
+            }
+        }
+    </style>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .product-page {
+            padding: 40px 0;
+            width: 95%;
+            margin: auto;
+            position: relative;
+        }
+        
+        .title-section-module-left h4 {
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #222;
+        }
+        /* ITEM VISA */
+        
+        .group-news {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: .3s;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .group-news:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+        }
+        
+        .group-news .img-news img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .group-news .title-news {
+            font-size: 15px;
+            padding: 12px;
+            font-weight: 600;
+            color: #333;
+        }
+        /* NAV — đặt lên 2 bên slider */
+        
+        .owl-nav {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            transform: translateY(-50%);
+            height: 0;
+            pointer-events: none;
+            /* cho phép click xuyên qua */
+        }
+        
+        .owl-nav button {
+            pointer-events: all;
+            position: absolute;
+            top: 0;
+            background: #fff !important;
+            border-radius: 50% !important;
+            width: 43px;
+            height: 43px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            display: flex !important;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px !important;
+            color: #333 !important;
+            transition: .2s;
+        }
+        
+        .owl-nav button.owl-prev {
+            left: -20px;
+            /* chỉnh để giống ảnh */
+        }
+        
+        .owl-nav button.owl-next {
+            right: -20px;
+        }
+        
+        .owl-nav button:hover {
+            background: #ff7b00 !important;
+            color: #fff !important;
+            transform: scale(1.05);
+        }
+        /* RESPONSIVE */
+        
+        @media (max-width: 768px) {
+            .group-news .img-news img {
+                height: 180px;
+            }
+            .owl-nav button.owl-prev {
+                left: -10px;
+            }
+            .owl-nav button.owl-next {
+                right: -10px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1 class="hidden-h1">CÔNG TY TNHH DU LỊCH QUỐC TẾ DHTravel</h1>
+    <section id="slider" class="slider-one">
+        <style>
+            /* --------------------------------- */
+            /* CẤU HÌNH CHUNG VÀ HEADER DESKTOP */
+            /* --------------------------------- */
+            
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                background: #f4f4f4;
+            }
+            
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 0 15px;
+            }
+            /* HEADER CHUNG */
+            
+            .main-header {
+                position: absolute;
+                top: 0;
+                width: 100%;
+                background-color: transparent;
+                transition: all 0.3s ease-in-out;
+                z-index: 999;
+            }
+            
+            .header-content {
+                display: flex;
+                align-items: stretch;
+                height: 70px;
+                padding: 0;
+                width: 100%;
+            }
+            /* LOGO NHỎ (Dùng cho Desktop) */
+            
+            .logo-area {
+                padding: 10px 20px;
+                background-color: #fff;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                flex-shrink: 0;
+            }
+            
+            .logo-link {
+                display: flex;
+                align-items: center;
+                text-decoration: none;
+            }
+            
+            .logo-link img {
+                height: 40px;
+                width: auto;
+                transition: height 0.3s;
+            }
+            /* LOGO LỚN CHO MOBILE (Đã điều chỉnh kích thước) */
+            
+            .top-logo-mobile {
+                display: none;
+                text-align: center;
+                padding: 20px 0;
+                /* Thêm padding trên dưới cho logo thở */
+                background-color: #fff;
+                width: 100%;
+                /* Đảm bảo full width */
+                box-sizing: border-box;
+            }
+            
+            .top-logo-mobile img {
+                width: 90%;
+                /* Tăng kích thước lên 90% */
+                max-width: 350px;
+                /* Giới hạn tối đa */
+              height: 250px;
+            }
+            /* MENU DESKTOP */
+            
+            .main-nav-desktop {
+                background-color: #384f67;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                flex-grow: 1;
+                justify-content: flex-start;
+            }
+            
+            .nav-list {
+                display: flex;
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                height: 100%;
+                width: 100%;
+                justify-content: flex-start;
+            }
+            
+            .nav-list li {
+                margin-right: 0;
+                position: relative;
+            }
+            
+            .nav-list a {
+                color: #fff;
+                text-decoration: none;
+                padding: 0 15px;
+                display: block;
+                font-size: 14px;
+                line-height: 70px;
+                transition: background-color 0.3s;
+                white-space: nowrap;
+            }
+            
+            .nav-list li:hover>a {
+                background-color: #ff3333;
+            }
+            /* Đẩy nút tìm kiếm desktop sang phải */
+            
+            .nav-list .search-item {
+                margin-left: auto;
+                margin-right: 0;
+            }
+            
+            .nav-list .search-item a {
+                padding-right: 20px;
+            }
+            /* --------------------------------- */
+            /* DESKTOP DROPDOWN MENU */
+            /* --------------------------------- */
+            
+            .dropdown-menu {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                background-color: #e5001c;
+                min-width: 250px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+                display: none;
+                z-index: 100;
+            }
+            
+            .has-dropdown:hover>.dropdown-menu {
+                display: block;
+            }
+            
+            .dropdown-menu li:hover>a {
+                background-color: #c90017;
+            }
+            
+            .dropdown-menu a {
+                color: #fff;
+                padding: 10px 15px;
+                line-height: normal;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                white-space: nowrap;
+            }
+            /* SUBMENU (Cấp 2) */
+            
+            .dropdown-menu .has-submenu {
+                position: relative;
+            }
+            
+            .sub-dropdown-menu {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                position: absolute;
+                top: 0;
+                left: 100%;
+                background-color: #e5001c;
+                min-width: 200px;
+                box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.2);
+                display: none;
+            }
+            
+            .dropdown-menu .has-submenu:hover>.sub-dropdown-menu {
+                display: block;
+            }
+            /* Icon mũi tên cho menu cấp 1 */
+            
+            .dropdown-menu .has-submenu>a .fas {
+                margin-left: 10px;
+            }
+            /* Nút Toggle (Ẩn trên Desktop) */
+            
+            .menu-toggle,
+            .mobile-search-toggle {
+                display: none;
+            }
+            /* SCROLLED STATE (Desktop) */
+            
+            .main-header.scrolled {
+                position: fixed;
+                top: 0;
+                background-color: #384f67;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            }
+            
+            .main-header.scrolled .header-content {
+                height: 50px;
+            }
+            
+            .main-header.scrolled .logo-area {
+                background-color: transparent;
+                padding: 0 15px 0 0;
+                height: 50px;
+            }
+            
+            .main-header.scrolled .logo-link img {
+                height: 30px;
+            }
+            
+            .main-header.scrolled .main-nav-desktop {
+                background-color: transparent;
+                height: 50px;
+            }
+            
+            .main-header.scrolled .nav-list a {
+                line-height: 50px;
+            }
+            /* --------------------------------- */
+            /* MOBILE SIDEBAR NAVIGATION (Giữ nguyên) */
+            /* --------------------------------- */
+            
+            .mobile-sidebar {
+                position: fixed;
+                top: 0;
+                left: -320px;
+                width: 300px;
+                height: 100%;
+                background-color: #384f67;
+                z-index: 1000;
+                overflow-y: auto;
+                transition: left 0.3s ease;
+            }
+            
+            .sidebar-open .mobile-sidebar {
+                left: 0;
+            }
+            
+            .sidebar-overlay {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0, 0, 0, 0.6);
+                z-index: 999;
+                display: none;
+                transition: opacity 0.3s;
+            }
+            
+            .sidebar-open .sidebar-overlay {
+                display: block;
+            }
+            
+            .sidebar-logo {
+                padding: 20px 15px;
+                text-align: center;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                position: relative;
+                background-color: #fff;
+            }
+            
+            .sidebar-logo img {
+                height: 50px;
+            }
+            
+            .close-btn {
+                position: absolute;
+                top: 15px;
+                right: 15px;
+                color: #384f67;
+                font-size: 24px;
+                cursor: pointer;
+            }
+            
+            .mobile-nav-list {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+            }
+            
+            .mobile-nav-list li {
+                position: relative;
+            }
+            
+            .mobile-nav-list li a {
+                display: block;
+                padding: 12px 15px;
+                color: #fff;
+                text-decoration: none;
+                font-size: 14px;
+                background-color: #384f67;
+                border-bottom: 1px solid #2d4154;
+                transition: background-color 0.2s;
+            }
+            
+            .mobile-nav-list li a:hover,
+            .mobile-nav-list li.has-submenu>a {
+                background-color: #3d5872;
+            }
+            
+            .submenu-toggle {
+                position: absolute;
+                top: 0;
+                right: 0;
+                height: 100%;
+                width: 50px;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+                font-size: 16px;
+                border-left: 1px solid #2d4154;
+                transition: transform 0.3s;
+            }
+            
+            .submenu {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                display: none;
+                background-color: #2d4154;
+            }
+            
+            .submenu a {
+                padding-left: 30px;
+                border-bottom: none;
+            }
+            /* --------------------------------- */
+            /* RESPONSIVE MỚI (HỖ TRỢ NHIỀU KÍCH THƯỚC) */
+            /* --------------------------------- */
+            /* BỐ CỤC CHUNG CHO MOBILE (Max Width 992px) */
+            
+            @media (max-width: 992px) {
+                .main-header {
+                    position: relative;
+                    background-color: transparent;
+                }
+                .main-header.scrolled {
+                    position: relative;
+                    box-shadow: none;
+                }
+                /* Thanh Menu/Toggle (Hamburger + Search) */
+                .header-content {
+                    background-color: #384f67;
+                    height: 50px;
+                    justify-content: space-between;
+                    align-items: center;
+                    padding: 0;
+                    /* Bỏ padding ngang của container trong phạm vi này */
+                }
+                /* Ẩn logo nhỏ desktop, hiện logo lớn full-width */
+                .logo-area {
+                    display: none;
+                }
+                .top-logo-mobile {
+                    display: block;
+                }
+                /* VỊ TRÍ CỦA HAMBURGER VÀ TÌM KIẾM */
+                .menu-toggle,
+                .mobile-search-toggle {
+                    display: block;
+                    padding: 0 15px;
+                    color: #fff;
+                    font-size: 24px;
+                    line-height: 50px;
+                    cursor: pointer;
+                    background-color: transparent;
+                    flex-shrink: 0;
+                }
+                .menu-toggle {
+                    order: -1;
+                    /* Hamburger bên trái */
+                }
+                .mobile-search-toggle {
+                    order: 1;
+                    /* Tìm kiếm bên phải */
+                    border-left: 1px solid rgba(255, 255, 255, 0.1);
+                }
+                /* ẨN MENU DESKTOP */
+                .main-nav-desktop {
+                    display: none;
+                }
+            }
+            /* ĐIỂM NGẮT THÊM (CHO MOBILE CỠ NHỎ HƠN 576px) */
+            
+            @media (max-width: 576px) {
+                /* Tinh chỉnh Logo Mobile cho màn hình siêu nhỏ */
+                .top-logo-mobile {
+                    padding: 15px 0;
+                }
+                .top-logo-mobile img {
+                    width: 95%;
+                    /* Cho phép Logo chiếm gần như toàn bộ chiều rộng */
+                }
+            }
+            /* --------------------------------- */
+            /* KHU VỰC NỘI DUNG GIẢ (HERO) */
+            /* --------------------------------- */
+            
+            .hero-section {
+                height: 400px;
+                /* Thay 'path/to/desert-bg.jpg' bằng ảnh nền của bạn */
+                background: url('path/to/desert-bg.jpg') no-repeat center center/cover;
+                color: white;
+                text-align: center;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            .page-content {
+                text-align: center;
+            }
+        </style>
+        <header id="header" class="header">
+            <header id="mainHeader" class="main-header">
+
+                <div class="top-logo-mobile">
+                    <img src="upload\photo\logo.jpg" alt="DH Travel Logo Lớn">
+                </div>
+
+                <div class="header-content container">
+
+                    <div id="menuToggle" class="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+
+                    <div class="logo-area">
+                        <a href="#" class="logo-link">
+                            <img id="logoImg" src="upload\photo\logo.jpg" alt="DH Travel Logo Nhỏ">
+                        </a>
+                    </div>
+
+                    <div class="mobile-search-toggle">
+                        <i class="fas fa-search"></i>
+                    </div>
+
+                    <nav class="main-nav-desktop">
+                        <ul class="nav-list">
+                            <li><a href="index.html">TRANG CHỦ</a></li>
+
+                            <li class="has-dropdown">
+                                <a href="#">TOUR NƯỚC NGOÀI</a>
+                                <ul class="dropdown-menu">
+                                    <li class="has-submenu">
+                                        <a href="#">CHÂU Á <i class="fas fa-caret-right"></i></a>
+                                        <ul class="sub-dropdown-menu">
+                                            <li><a href="tourngoai.html">Maldives</a></li>
+                                            <li><a href="tourngoai.html">Nam Cực</a></li>
+                                            <li><a href="tourngoai.html">Ấn Độ</a></li>
+                                            <li><a href="tourngoai.html">Iran</a></li>
+                                            <li><a href="tourngoai.html">Bali-Brunei</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="has-submenu"><a href="#">CHÂU ĐẠI DƯƠNG <i class="fas fa-caret-right"></i></a></li>
+                                    <li class="has-submenu"><a href="#">CHÂU ÂU <i class="fas fa-caret-right"></i></a></li>
+                                    <li><a href="#">TOUR ĐỘC ĐÁO</a></li>
+                                    <li><a href="#">TOUR ĐOÀN - TEAM BUILDING</a></li>
+                                </ul>
+                            </li>
+
+                            <li><a href="#">TOUR TRONG NƯỚC</a></li>
+                            <li><a href="#">TOUR INBOUND</a></li>
+                            <li class="has-dropdown">
+                                <a href="#">TUOR THÊM</a>
+                                <ul class="dropdown-menu">
+                                    <li class="has-submenu">
+                                        <a href="blog.html">TIN TỨC</a>
+                                    </li>
+                                    <li class="has-submenu">
+                                        <a href="blog.html">KINH NGHIỆM DU LỊCH <i class="fas fa-caret-right"></i></a>
+                                    </li>
+                                    <li class="has-submenu"><a href="#">DỊCH VỤ VISA <i class="fas fa-caret-right"></i></a></li>
+                                    <li><a href="tourngoai.html">TOUR ĐỘC ĐÁO</a></li>
+                                    <li><a href="tourngoai.html">TOUR ĐOÀN - TEAM BUILDING</a></li>
+                                </ul>
+                            </li>
+                            <li class="has-dropdown">
+                                <a href="#">DỊCH VỤ KHÁC</a>
+                                <ul class="dropdown-menu">
+                                    <li class="has-submenu">
+                                        <a href="#">TIN TỨC</a>
+                                    </li>
+                                    <li class="has-submenu">
+                                        <a href="#">KINH NGHIỆM DU LỊCH <i class="fas fa-caret-right"></i></a>
+                                    </li>
+                                    <li class="has-submenu"><a href="#">DỊCH VỤ VISA <i class="fas fa-caret-right"></i></a></li>
+                                    <li><a href="#">TOUR ĐỘC ĐÁO</a></li>
+                                    <li><a href="#">TOUR ĐOÀN - TEAM BUILDING</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">LỊCH KHỞI HÀNH</a></li>
+                            <li><a href="#">LIÊN HỆ</a></li>
+                            <li class="search-item"><a href="#"><i class="fas fa-search"></i></a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+
+            <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+            <nav id="mobileSidebar" class="mobile-sidebar">
+                <div class="sidebar-logo">
+                    <img src="upload\photo\logo.jpg" alt="Logo">
+                    <span class="close-btn" id="closeSidebar"><i class="fas fa-times"></i></span>
+                </div>
+
+                <ul class="mobile-nav-list">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li class="has-submenu">
+                        <a href="#">Tour nước ngoài</a>
+                        <span class="submenu-toggle"><i class="fas fa-angle-right"></i></span>
+                        <ul class="submenu">
+                            <li><a href="tourngoai.html">Châu Á</a></li>
+                            <li><a href="tourngoai.html">Châu Âu</a></li>
+                            <li><a href="tourngoai.html">Châu Mỹ</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Tour trong nước</a></li>
+                    <li><a href="#">Tour Inbound</a></li>
+                    <li><a href="#">Tours thêm</a></li>
+                    <li><a href="blog.html">TIN TỨC</a></li>
+                    <li class="has-submenu">
+                        <a href="#">Dịch vụ VISA</a>
+                        <span class="submenu-toggle"><i class="fas fa-angle-right"></i></span>
+                    </li>
+                    <li><a href="#">Vé máy bay</a></li>
+                    <li><a href="#">Thuê xe</a></li>
+                    <li><a href="#">Kinh nghiệm</a></li>
+                    <li><a href="#">Lịch khởi hành</a></li>
+                    <li><a href="#">Liên hệ</a></li>
+                </ul>
+            </nav>
+
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+            <script>
+                $(document).ready(function() {
+                    var header = $('#mainHeader');
+                    var scrollDistance = 100;
+
+                    // Xử lý hiệu ứng Sticky Header (CHỈ TRÊN DESKTOP)
+                    if ($(window).width() > 992) {
+                        $(window).scroll(function() {
+                            if ($(this).scrollTop() > scrollDistance) {
+                                header.addClass('scrolled');
+                            } else {
+                                header.removeClass('scrolled');
+                            }
+                        });
+                    }
+
+                    // Xử lý Mở/Đóng Sidebar
+                    $('#menuToggle').click(function() {
+                        $('body').addClass('sidebar-open');
+                        $(this).find('i').removeClass('fa-bars').addClass('fa-times');
+                    });
+
+                    $('#closeSidebar, #sidebarOverlay').click(function() {
+                        $('body').removeClass('sidebar-open');
+                        $('#menuToggle').find('i').removeClass('fa-times').addClass('fa-bars');
+                    });
+
+                    // Xử lý Submenu (Menu 2 cấp cho Mobile Sidebar)
+                    $('.submenu-toggle').click(function(e) {
+                        e.preventDefault();
+                        var parentLi = $(this).parent('li');
+
+                        parentLi.find('.submenu').slideToggle(300);
+
+                        $(this).find('i').toggleClass('fa-angle-right fa-angle-down');
+                    });
+                });
+            </script>
+        </header>
+
+        <!-- <div class="home-slider" id="home-slider"></div> -->
+        <style>
+            html,
+            body {
+                margin: 0;
+                padding: 0;
+            }
+            
+            #jssor_1 {
+                position: relative;
+                margin: 0 auto;
+                width: 1300px;
+                height: 500px;
+                overflow: hidden;
+                visibility: hidden;
+            }
+            
+            [u="slides"] {
+                position: relative;
+                width: 1300px;
+                height: 500px;
+            }
+            
+            [u="slides"] img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            /* DOTS */
+            
+            .jssorb051 .i {
+                position: absolute;
+                cursor: pointer;
+            }
+            
+            .jssorb051 .i .b {
+                fill: #fff;
+                fill-opacity: 0.3;
+            }
+            
+            .jssorb051 .i:hover .b {
+                fill-opacity: .7;
+            }
+            
+            .jssorb051 .iav .b {
+                fill-opacity: 1;
+            }
+            
+            .jssorb051 .i.idn {
+                opacity: .3;
+            }
+            /* ARROWS */
+            
+            .jssora051 {
+                display: block;
+                cursor: pointer;
+            }
+            
+            .jssora051 .a {
+                fill: none;
+                stroke: #fff;
+                stroke-width: 380;
+                stroke-miterlimit: 10;
+            }
+            
+            .jssora051:hover {
+                opacity: .8;
+            }
+        </style>
+
+        <div id="jssor_1">
+
+            <div u="slides">
+                <div><img src="https://picsum.photos/id/1011/1400/600"></div>
+                <div><img src="https://picsum.photos/id/1015/1400/600"></div>
+                <div><img src="https://picsum.photos/id/1025/1400/600"></div>
+            </div>
+
+            <!-- CENTER DOTS -->
+            <div u="navigator" class="jssorb051" style="
+            position:absolute;
+            left:50%;
+            bottom:20px;
+            transform:translateX(-50%);
+         ">
+                <div u="prototype" class="i" style="width:14px;height:14px;">
+                    <svg viewbox="0 0 16000 16000" style="width:100%;height:100%;">
+                <circle class="b" cx="8000" cy="8000" r="5500"></circle>
+            </svg>
+                </div>
+            </div>
+
+            <!-- PREV (nằm giữa chiều cao) -->
+            <!-- <div u="arrowleft" class="jssora051" style="width:55px;height:55px;top:50%;left:25px;transform:translateY(-50%);">
+                <svg viewbox="0 0 16000 16000" style="width:100%;height:100%;">
+            <polyline class="a" points="11000,2000 5000,8000 11000,14000"></polyline>
+            </svg>
+        </div> -->
+
+            <!-- NEXT (nằm giữa chiều cao) -->
+            <!-- <div u="arrowright" class="jssora051" style="width:55px;height:55px;top:50%;right:25px;transform:translateY(-50%);">
+            <svg viewbox="0 0 16000 16000" style="width:100%;height:100%;">
+            <polyline class="a" points="5000,2000 11000,8000 5000,14000"></polyline>
+        </svg>
+        </div> -->
+
+        </div>
+        <script>
+            window.onload = function() {
+
+                var options = {
+                    $AutoPlay: 1,
+                    $SlideDuration: 700,
+                    $DragOrientation: 3,
+                    $ArrowNavigatorOptions: {
+                        $Class: $JssorArrowNavigator$
+                    },
+                    $BulletNavigatorOptions: {
+                        $Class: $JssorBulletNavigator$
+                    }
+                };
+
+                var slider = new $JssorSlider$("jssor_1", options);
+
+                function ScaleSlider() {
+                    var parentWidth = slider.$Elmt.parentNode.clientWidth;
+                    if (parentWidth) slider.$ScaleWidth(Math.min(parentWidth, 1300));
+                    else setTimeout(ScaleSlider, 30);
+                }
+
+                ScaleSlider();
+                window.addEventListener("resize", ScaleSlider);
+                window.addEventListener("orientationchange", ScaleSlider);
+            }
+        </script>
+
+
+    </section>
+   
+<script>
+    function scrollToTop() {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    }
+</script>
+</body>
+
+</html>
